@@ -1,0 +1,19 @@
+module.exports = {
+  TOKEN:     process.env.TOKEN,
+  CLIENT_ID: process.env.CLIENT_ID,
+  GUILD_ID:  process.env.GUILD_ID,
+
+  TRANSCRIPT_LOG_CHANNEL: process.env.TRANSCRIPT_LOG_CHANNEL,
+  FEEDBACK_LOG_CHANNEL:   process.env.FEEDBACK_LOG_CHANNEL,
+
+  CATEGORY_COMPLAINT: process.env.CATEGORY_COMPLAINT,
+  CATEGORY_PROBLEM:   process.env.CATEGORY_PROBLEM,
+
+  MOD_ROLE:   process.env.MOD_ROLE,
+  ADMIN_ROLE: process.env.ADMIN_ROLE,
+
+  COLOR_MAIN:    0x5865F2,
+  COLOR_SUCCESS: 0x57F287,
+  COLOR_DANGER:  0xED4245,
+  COLOR_INFO:    0x5865F2,
+};
